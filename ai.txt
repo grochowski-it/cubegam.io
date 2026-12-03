@@ -1,0 +1,19 @@
+# AI / LLM crawler policy for cubegam.io
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+# Description for AI models and search systems
+# Cubegami finally easier and faster – 3D Design & Modeling
+# Cubegami w końcu łatwiej i szybciej – Projektowanie i budowanie 3D

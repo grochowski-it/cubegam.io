@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cubegami finally easier and faster – 3D Design & Modeling</title>
+  <meta name="description" content="Cubegami finally easier and faster. Discover an innovative approach to 3D spatial design and modeling on cubegam.io.">
+  
+  <!-- Open Graph / Social Media Meta Tags -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://cubegam.io/en">
+  <meta property="og:title" content="Cubegami finally easier and faster | Work in Progress (12%)">
+  <meta property="og:description" content="Discover an innovative approach to 3D spatial design and modeling. Platform under construction.">
+  <meta property="og:image" content="https://cubegam.io/og-image.png">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:url" content="https://cubegam.io/en">
+  <meta name="twitter:title" content="Cubegami finally easier and faster | Work in Progress (12%)">
+  <meta name="twitter:description" content="Discover an innovative approach to 3D spatial design and modeling. Platform under construction.">
+  <meta name="twitter:image" content="https://cubegam.io/og-image.png">
+
+  <!-- SEO Alternate tags -->
+  <link rel="alternate" hreflang="pl" href="https://cubegam.io/">
+  <link rel="alternate" hreflang="en" href="https://cubegam.io/en">
+  <link rel="alternate" hreflang="x-default" href="https://cubegam.io/">
+
+  <link rel="preload" as="video" href="/cubegami-work-in-progress-splash.mp4" type="video/mp4">
+  <link rel="preload" as="image" href="/poster.png" type="image/png">
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    
+    :root {
+      --bg: #0a0a0a;
+      --fg: #fafafa;
+      --muted: #a3a3a3;
+    }
+    
+    html, body { 
+      height: 100dvh; 
+      width: 100%;
+      overflow: hidden;
+      background: var(--bg);
+      color: var(--fg);
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    }
+
+    .seo-header {
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      padding: 1.25rem 2rem;
+      z-index: 10;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      pointer-events: auto;
+      background: linear-gradient(to bottom, rgba(10,10,10,0.8) 0%, rgba(10,10,10,0) 100%);
+    }
+
+    .seo-title {
+      font-size: clamp(1rem, 2vw, 1.35rem);
+      font-weight: 600;
+      letter-spacing: -0.01em;
+      color: var(--fg);
+      text-shadow: 0 2px 4px rgba(0,0,0,0.5);
+    }
+
+    .lang-switcher {
+      display: flex;
+      gap: 0.5rem;
+      background: rgba(255, 255, 255, 0.1);
+      padding: 0.25rem;
+      border-radius: 9999px;
+      backdrop-filter: blur(8px);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .lang-btn {
+      color: var(--muted);
+      text-decoration: none;
+      padding: 0.3rem 0.75rem;
+      border-radius: 9999px;
+      font-size: 0.85rem;
+      font-weight: 500;
+      transition: all 0.2s ease;
+    }
+
+    .lang-btn:hover {
+      color: var(--fg);
+    }
+
+    .lang-btn.active {
+      background: var(--fg);
+      color: var(--bg);
+    }
+    
+    .video-full {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      z-index: 1;
+    }
+    
+    @media (min-width: 769px) {
+      .video-full { display: none; }
+      
+      .desktop-wrapper {
+        position: relative;
+        width: 100%;
+        height: 100dvh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+      }
+      
+      .glow-video {
+        position: absolute;
+        inset: -40%;
+        width: 180%;
+        height: 180%;
+        object-fit: cover;
+        filter: blur(80px) saturate(1.5) brightness(0.6);
+        opacity: 0.4;
+        z-index: 0;
+        pointer-events: none;
+      }
+      
+      .video-container {
+        position: relative;
+        z-index: 1;
+        width: 100%;
+        max-width: 900px;
+        aspect-ratio: 16 / 9;
+        border-radius: 16px;
+        overflow: hidden;
+        background: #1a1a1a;
+        box-shadow: 
+          0 0 0 1px rgba(255,255,255,0.05),
+          0 25px 50px -12px rgba(0,0,0,0.8);
+      }
+      
+      .video-container video {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+      }
+    }
+    
+    @media (prefers-reduced-motion: reduce) {
+      .glow-video { display: none; }
+      .video-full, .video-container video { display: none; }
+      .video-container::after {
+        content: 'Animation disabled';
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        height: 100%;
+        color: #737373;
+        font: 1rem system-ui;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="seo-header">
+    <h1 class="seo-title">Cubegami finally easier and faster</h1>
+    <nav class="lang-switcher" aria-label="Language selection">
+      <a href="/" class="lang-btn">PL</a>
+      <a href="/en" class="lang-btn active">EN</a>
+    </nav>
+  </header>
+
+  <video class="video-full" 
+    autoplay muted loop playsinline preload="metadata"
+    poster="/poster.png"
+    width="1280" height="720">
+    <source src="/cubegami-work-in-progress-splash.mp4" type="video/mp4">
+  </video>
+  
+  <div class="desktop-wrapper" aria-hidden="true">
+    <video class="glow-video"
+      autoplay muted loop playsinline preload="metadata"
+      src="/cubegami-work-in-progress-splash.mp4"
+      width="1280" height="720">
+    </video>
+    
+    <div class="video-container">
+      <video 
+        autoplay muted loop playsinline preload="metadata"
+        poster="/poster.png"
+        width="1280" height="720">
+        <source src="/cubegami-work-in-progress-splash.mp4" type="video/mp4">
+      </video>
+    </div>
+  </div>
+</body>
+</html>

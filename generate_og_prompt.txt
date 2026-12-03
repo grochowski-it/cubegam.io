@@ -1,0 +1,7 @@
+# Prompt do wygenerowania grafiki Open Graph (OG Image / Social Share - 1200x630px)
+
+## Opis wizualny / Koncepcja:
+Nowoczesna, minimalistyczna i futurystyczna grafika w stylu "Work in Progress" dla platformy 3D (Cubegam.io).
+
+## Prompt dla AI (Midjourney / DALL-E 3 / Canva AI):
+"A professional Open Graph social share image (1200x630 pixels) for a futuristic 3D design platform called 'Cubegami'. Dark aesthetic background (#0a0a0a) with subtle glowing neon accents (cyan and violet). In the center, a stylish 3D isometric wireframe cube or origami-like geometric shape partially assembled to symbolize 'Work in Progress'. At the bottom or center, include a sleek percentage progress bar showing '12%' completion with a glowing progress line. High-tech, clean typography saying 'Cubegam.io - Work in Progress', cinematic lighting, sleek tech startup vibe, 8k resolution, ultra-clean."
